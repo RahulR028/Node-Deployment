@@ -1,0 +1,15 @@
+{
+  "name": "29-november-2025",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.cjs",
+   "scripts": {
+    "start": "node app.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "git": "^0.1.5"
+  }
+}
